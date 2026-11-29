@@ -807,21 +807,21 @@ function WorkSection() {
                         name: "Frontend Design",
                         author: "Anthropic",
                         role: "Aesthetic thesis, typography & layout identity",
-                        url: "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+                        url: "https://agenticskills.io/skills/frontend-design",
                         Icon: Layout
                       },
                       {
                         name: "UI/UX Pro Max",
                         author: "NextLevelBuilder",
                         role: "Design system engine, color palettes & UX guidelines",
-                        url: "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+                        url: "https://agenticskills.io/skills/ui-ux-pro-max",
                         Icon: Layers
                       },
                       {
-                        name: "Web Design Guidelines",
-                        author: "Vercel Labs",
-                        role: "100+ rules for accessibility, forms & UI polish",
-                        url: "https://github.com/vercel-labs/agent-skills",
+                        name: "Taste Skill",
+                        author: "AgenticSkills",
+                        role: "Editorial & minimalist visual direction",
+                        url: "https://agenticskills.io/skills/taste-skill",
                         Icon: Eye
                       },
                       {
@@ -832,10 +832,10 @@ function WorkSection() {
                         Icon: SlidersHorizontal
                       },
                       {
-                        name: "React Best Practices",
-                        author: "Vercel Labs",
-                        role: "Performance, rendering & component architecture",
-                        url: "https://github.com/vercel-labs/agent-skills",
+                        name: "Webapp Testing",
+                        author: "AgenticSkills",
+                        role: "End-to-end Playwright testing & UI verification",
+                        url: "https://agenticskills.io/skills/webapp-testing",
                         Icon: Zap
                       }
                     ].map(({ Icon, ...skill }) => (
